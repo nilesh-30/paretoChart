@@ -1,0 +1,190 @@
+{
+    "dataRoles": [
+        { "name": "Category", "kind": "Grouping", "displayName": "Category" },
+        { "name": "Value", "kind": "Measure", "displayName": "Value" }
+    ],
+    "objects": {
+        "barSettings": {
+            "properties": {
+                "barColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "barBorderColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "barBorderWidth": {
+                    "type": { "numeric": true }
+                },
+                "barTextColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "barTextFontSize": {
+                    "type": { "numeric": true }
+                },
+                "barHoverBgColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "barHoverFontColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "barHoverFontSize": {
+                    "type": { "numeric": true }
+                },
+                "barHoverBorderColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "showBarHover": {
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "lineSettings": {
+            "properties": {
+                "lineColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "lineWidth": {
+                    "type": { "numeric": true }
+                },
+                "markerColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "markerSize": {
+                    "type": { "numeric": true }
+                },
+                "markerBorderColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "markerBorderWidth": {
+                    "type": { "numeric": true }
+                },
+                "lineTextColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "lineTextFontSize": {
+                    "type": { "numeric": true }
+                },
+                "lineHoverBgColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "lineHoverFontColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "lineHoverFontSize": {
+                    "type": { "numeric": true }
+                },
+                "lineHoverBorderColor": {
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "showLineHover": {
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "xAxisSettings": {
+            "properties": {
+                "xAxisTitleFontFamily": { 
+                    "type": { "text": true } 
+                },
+                "xAxisTitleFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "xAxisTitleFontColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                },
+                "xAxisTickFontFamily": { 
+                    "type": { "text": true } 
+                },
+                "xAxisTickFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "xAxisTickFontColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                }
+            }
+        },
+        "yAxisSettings": {
+            "properties": {
+                "yAxisTitleFontFamily": { 
+                    "type": { "text": true }
+                },
+                "yAxisTitleFontSize": {  
+                    "type": { "numeric": true } 
+                },
+                "yAxisTitleFontColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                },
+                "yAxisTickFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "yAxisTickFontColor": {  
+                    "type": { "fill": { "solid": { "color": true } } } 
+                }
+            }
+        },
+        "y2AxisSettings": {
+            "properties": {
+                "y2AxisTitleFontFamily": { 
+                    "type": { "text": true } 
+                },
+                "y2AxisTitleFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "y2AxisTitleFontColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                },
+                "y2AxisTickFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "y2AxisTickFontColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                }
+            }
+        },
+        "legendSettings": {
+            "properties": {
+                "showLegend": {
+                    "type": { "bool": true }
+                },
+                "legendFontFamily": { 
+                    "type": { "text": true } 
+                },
+                "legendFontSize": { 
+                    "type": { "numeric": true } 
+                },
+                "legendBorderColor": { 
+                    "type": { "fill": { "solid": { "color": true } } } 
+                },
+                "legendBorderWidth": { 
+                    "type": { "numeric": true } 
+                }
+            }
+        },
+        "marginSettings": {
+            "properties": {
+                "marginTop": { 
+                    "type": { "numeric": true } 
+                },
+                "marginBottom": { 
+                    "type": { "numeric": true } 
+                },
+                "marginLeft": { 
+                    "type": { "numeric": true } 
+                },
+                "marginRight": { 
+                    "type": { "numeric": true } 
+                }
+            }
+        }
+    },
+    "dataViewMappings": [{
+        "conditions": [
+            { "Category": { "max": 1 }, "Value": { "max": 1 } }
+        ],
+        "categorical": {
+            "categories": { "for": { "in": "Category" } },
+            "values": { "select": [{ "bind": { "to": "Value" } }] }
+        }
+    }],
+    "privileges": []
+}
